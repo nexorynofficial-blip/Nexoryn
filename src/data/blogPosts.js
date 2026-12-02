@@ -46,18 +46,18 @@ const L = LINKS;
 export const BLOG_POSTS = [
   {
     slug: "ai-automation-company-what-they-do-cost-how-to-vet-one",
-    title: "AI Automation Company: What They Do, Cost & How to Vet One",
-    seoTitle: "AI Automation Company: Cost & How to Vet One | Nexoryn",
+    title: "AI Automation Company: What They Do, Cost & How to Vet One in 2027",
+    seoTitle: "AI Automation Company 2027: Cost & How to Vet One | Nexoryn",
     metaDescription:
-      "What an AI automation company does, what projects cost ($1,000–$110,000), and how to check a vendor's system is live in production, not a demo.",
+      "What an AI automation company does, what projects cost in 2027 ($200–$12,000), and how to check a vendor's system is live in production, not a demo.",
     category: "AI Automation",
     datePublished: "2026-11-26",
-    dateModified: "2026-11-26",
+    dateModified: "2026-12-02",
     readMinutes: 7,
     excerpt:
       "What an AI automation company really does, what projects cost, how long they take, and the questions that separate a system running in production from a recorded demo.",
     image: "ai-thumbnail",
-    imageAlt: "AI automation company: what they do, cost, and how to vet one — Nexoryn",
+    imageAlt: "AI automation company in 2027: what they do, cost, and how to vet one — Nexoryn",
     ogImage: "/blog/images/ai-automation-company-thumbnail.png",
     author: {
       name: "Waseem",
@@ -138,9 +138,9 @@ export const BLOG_POSTS = [
         type: "table",
         head: ["Project type", "Typical range", "What's usually included"],
         rows: [
-          ["Single-workflow automation", "$1,000–$10,000", "One process mapped, built, and connected to one or two tools"],
-          ["Multi-system integration", "$10,000–$35,000", "Several workflows, multiple tool connections, exception handling"],
-          ["Custom AI agent build", "$35,000–$110,000", "A bespoke agent handling judgment-based tasks across systems"],
+          ["Single-workflow automation", "$200–$500", "One process mapped, built, and connected to one or two tools"],
+          ["Multi-system integration", "$1,000–$4,000", "Several workflows, multiple tool connections, exception handling"],
+          ["Custom AI agent build", "$3,000–$12,000", "A bespoke agent handling judgment-based tasks across systems"],
         ],
       },
       {
@@ -149,7 +149,7 @@ export const BLOG_POSTS = [
       },
       {
         type: "p",
-        text: "Ask which model a quote is based on before you compare two numbers side by side — a $2,000 licensing quote and a $90,000 custom-build quote aren't competing for the same job.",
+        text: "Ask which model a quote is based on before you compare two numbers side by side — a $400 licensing quote and a $10,000 custom-build quote aren't competing for the same job.",
       },
       {
         type: "img",
@@ -171,8 +171,8 @@ export const BLOG_POSTS = [
         type: "table",
         head: ["Project type", "Typical timeline"],
         rows: [
-          ["Single-workflow automation", "1–3 weeks"],
-          ["Multi-system integration", "4–7 weeks"],
+          ["Single-workflow automation", "3–7 days"],
+          ["Multi-system integration", "2–4 weeks"],
           ["Custom AI agent build", "1–3 months"],
         ],
       },
@@ -291,11 +291,11 @@ export const BLOG_POSTS = [
         items: [
           {
             q: "How much does an AI automation company cost?",
-            a: "It depends heavily on the pricing model. A single-workflow automation runs $1,000–$10,000; a custom AI agent build runs $35,000–$110,000. Ask which model — licensing or custom build — a quote is based on before comparing numbers.",
+            a: "It depends heavily on the pricing model. A single-workflow automation runs $200–$500; a custom AI agent build runs $3,000–$12,000. Ask which model — licensing or custom build — a quote is based on before comparing numbers.",
           },
           {
             q: "How long does AI automation implementation take?",
-            a: "Simple single-workflow projects typically take 1–3 weeks. Multi-system integrations run 4–7 weeks, and custom agent builds take 1–3 months, especially with legacy systems or messy data involved.",
+            a: "Simple single-workflow projects typically take 3–7 days. Multi-system integrations run 2–4 weeks, and custom agent builds take 1–3 months, especially with legacy systems or messy data involved.",
           },
           {
             q: "What's the difference between RPA and AI automation?",
@@ -334,18 +334,18 @@ export const BLOG_POSTS = [
   },
   {
     slug: "website-development-services-whats-included-2026-pricing",
-    title: "Website Development Services: What's Included and What It Costs",
-    seoTitle: "Website Development Services: 2026 Pricing Guide | Nexoryn",
+    title: "Website Development Services: What's Included and What It Costs in 2027",
+    seoTitle: "Website Development Services: 2027 Pricing Guide | Nexoryn",
     metaDescription:
-      "Compare website development services, real pricing, and what's included — see how Nexoryn builds sites wired to automation from day one.",
+      "Compare website development services, real 2027 pricing, and what's included — see how Nexoryn builds sites wired to automation from day one.",
     category: "Web Development",
     datePublished: "2026-11-25",
-    dateModified: "2026-11-25",
+    dateModified: "2026-12-02",
     readMinutes: 8,
     excerpt:
       "What website development services actually include, what drives the price, what to check before you sign, and why the build should connect to your automation from day one.",
     image: "thumbnail",
-    imageAlt: "Website development services: what's included and 2026 pricing — Nexoryn",
+    imageAlt: "Website development services: what's included and 2027 pricing — Nexoryn",
     ogImage: "/blog/images/website-development-services-thumbnail.png",
     author: {
       name: "Waseem",
@@ -355,7 +355,7 @@ export const BLOG_POSTS = [
     byline:
       "Written by the Nexoryn team that scopes and builds these projects — not a content writer summarizing other agencies' pages.",
     intro:
-      "Website development services cover the full design and technical build of a website — the front-end interface, the back-end systems, the content management setup, and the hosting and testing that keep it running. For mid-sized companies, these projects typically cost between $1,500 and $75,000 or more, depending on scope.",
+      "Website development services cover the full design and technical build of a website — the front-end interface, the back-end systems, the content management setup, and the hosting and testing that keep it running. For mid-sized companies, these projects typically cost between $500 and $15,000, depending on scope.",
     blocks: [
       { type: "h2", text: "What \"website development services\" actually includes" },
       {
@@ -411,8 +411,8 @@ export const BLOG_POSTS = [
         head: ["Service type", "Typical use case", "Typical timeline"],
         rows: [
           ["Business/marketing site", "Lead generation, company presence", "1–3 weeks"],
-          ["Web application", "Customer portals, internal tools", "3–6 weeks"],
-          ["E-commerce build", "Online stores, product catalogs", "2–4 weeks"],
+          ["Web application", "Customer portals, internal tools", "4–8 weeks"],
+          ["E-commerce build", "Online stores, product catalogs", "4–6 weeks"],
           ["CMS or headless build", "Content-heavy sites, multi-channel publishing", "1–3 weeks"],
           ["API/third-party integration", "Connecting a site to existing business tools", "Varies by system (minor compression only)"],
         ],
@@ -431,9 +431,9 @@ export const BLOG_POSTS = [
         type: "table",
         head: ["Project type", "Typical range", "What's usually included"],
         rows: [
-          ["Simple business site (5–10 pages)", "$1,500–$5,000", "Design, CMS setup, basic SEO"],
-          ["Mid-size business site", "$5,000–$15,000", "Custom design, integrations, content migration"],
-          ["Custom web application", "$15,000–$50,000+", "Custom features, database design, ongoing dev"],
+          ["Simple business site (5–10 pages)", "$500–$1,200", "Design, CMS setup, basic SEO"],
+          ["Mid-size business site", "$1,400–$3,500", "Custom design, integrations, content migration"],
+          ["Custom web application", "$5,000–$15,000", "Custom features, database design, ongoing dev"],
         ],
       },
       {
@@ -447,8 +447,8 @@ export const BLOG_POSTS = [
       {
         type: "img",
         imageKey: "pricing-table",
-        width: 1122,
-        height: 1402,
+        width: 1148,
+        height: 1371,
         file: "website-development-services-pricing-table",
         alt: "Website development pricing by project type, from simple business sites to custom web applications.",
         caption: "Typical website development costs by project size.",
@@ -596,7 +596,7 @@ export const BLOG_POSTS = [
         items: [
           {
             q: "How much do website development services cost?",
-            a: "It depends on scope more than anything else. Simple business sites run $1,500–$5,000; custom web applications with integrations run $15,000–$50,000+. Get a line-item quote, not a single number, so you know exactly what you're paying for.",
+            a: "It depends on scope more than anything else. Simple business sites run $500–$1,200; custom web applications with integrations run $5,000–$15,000. Get a line-item quote, not a single number, so you know exactly what you're paying for.",
           },
           {
             q: "What's the difference between web design and web development?",
@@ -604,7 +604,7 @@ export const BLOG_POSTS = [
           },
           {
             q: "How long does a website development project take?",
-            a: "It depends on project type. A business or marketing site typically takes 1–3 weeks, a web application 3–6 weeks, and an e-commerce build 2–4 weeks.",
+            a: "It depends on project type. A business or marketing site typically takes 1–3 weeks, a web application 4–8 weeks, and an e-commerce build 4–6 weeks.",
           },
           {
             q: "Do I need ongoing support after launch?",
