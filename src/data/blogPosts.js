@@ -39,11 +39,356 @@ export const LINKS = {
   voiceAgents: "/services", // wanted: /services/voice-ai-agents
   websiteDevelopment: "/blog/website-development-services-whats-included-2026-pricing", // wanted: /services/website-development
   integrations: "/services", // wanted: /services/api-integrations
+  estimate: "/contact",
+  aiAutomationCompany: "/blog/ai-automation-company-what-they-do-cost-how-to-vet-one",
 };
 
 const L = LINKS;
 
 export const BLOG_POSTS = [
+  {
+    slug: "hire-a-web-developer-costs-models-how-to-vet-one",
+    title: "Hire a Web Developer: Costs, Models & How to Vet One",
+    seoTitle: "Hire a Web Developer: Costs & How to Vet One | Nexoryn",
+    metaDescription:
+      "What it costs to hire a web developer ($25–$180/hr), how freelancers, agencies and in-house hires compare, and how to vet one before you sign.",
+    category: "Web Development",
+    datePublished: "2026-12-04",
+    dateModified: "2026-12-04",
+    readMinutes: 9,
+    excerpt:
+      "What a web developer costs, how freelancers, agencies, dedicated teams and in-house hires compare, how to vet one, and who handles automation after launch.",
+    image: "hire-thumbnail",
+    imageAlt: "Hire a Web Developer: Costs, Models & How to Vet One, Nexoryn blog thumbnail.",
+    ogImage: "/blog/images/hire-a-web-developer-thumbnail.png",
+    author: {
+      name: "Waseem",
+      title: "Co-Founder",
+      url: "https://www.linkedin.com/in/waseem-farooq-758a74251/",
+    },
+    byline:
+      "Written by the Nexoryn team that scopes and builds these projects, not a content writer summarizing other agencies' pages.",
+    intro:
+      "If you're about to hire a web developer, the two questions on your mind are probably simple: what will this cost, and how do you avoid picking the wrong person. Here's a rough answer: expect $25–$180 an hour depending on experience, or $500–$30,000+ for a full project depending on scope, and the right hiring model depends entirely on how complex your project is.",
+    blocks: [
+      {
+        type: "p",
+        text: "This guide walks through the real options (freelancer, agency, dedicated team, or in-house), what each one costs, how to vet whoever you pick, and the one question almost nobody asks before signing a contract: who handles what your site needs to do after it launches.",
+      },
+
+      { type: "h2", text: "What Does It Cost to Hire a Web Developer?" },
+      {
+        type: "p",
+        text: "A web developer typically costs $25–$180 per hour or $500–$30,000+ per project, depending on experience level and project complexity.",
+      },
+      {
+        type: "table",
+        head: ["Experience level", "Hourly rate", "Typical project cost"],
+        rows: [
+          ["Junior", "$25–$50/hr", "$500–$2,500 (simple brochure site)"],
+          ["Mid-level", "$50–$90/hr", "$3,000–$8,000 (custom build, CMS site)"],
+          ["Senior", "$90–$180/hr", "$10,000–$30,000+ (web app, e-commerce)"],
+          ["Agency", "20–40% above freelance rates", "Project-based, scoped per requirements"],
+        ],
+      },
+      {
+        type: "img",
+        imageKey: "hire-rates-table",
+        width: 1536,
+        height: 1024,
+        file: "hire-a-web-developer-rates-table",
+        alt: "Table of web developer hourly rates and project costs by experience level.",
+        caption: "Web developer hourly rates and project costs by experience level.",
+      },
+      {
+        type: "p",
+        text: "A few things push the price up fast: custom functionality instead of a template, a tight deadline, and anything that needs to connect to other systems, such as payment processors, CRMs, and booking tools. A simple five-page brochure site is a very different job from a web application with user accounts and a database behind it.",
+      },
+      {
+        type: "p",
+        text: "If you're working across regions, rates vary too. Developers in the US and UK typically charge more than those in Eastern Europe or South Asia for comparable work. That doesn't mean cheaper is worse. It means you need to vet harder, which we'll get to.",
+      },
+      {
+        type: "p",
+        text: `Not sure what a build should include before you compare quotes? See [what's included in website development services](${L.websiteDevelopment}).`,
+      },
+      {
+        type: "p",
+        text: "One mistake we see often: a company picks the lowest quote without asking what's excluded from it. A $500 site and a $5,000 site can look identical in a proposal. The difference shows up later, when you ask who handles revisions, hosting setup, and bugs after launch.",
+      },
+
+      { type: "h2", text: "Freelancer vs. Agency vs. Dedicated Team vs. In-House" },
+      {
+        type: "p",
+        text: "Your project size and how much time you have to manage it should decide this, not just the price tag.",
+      },
+      {
+        type: "table",
+        head: ["Model", "Best for", "Typical cost", "Real risk"],
+        rows: [
+          [
+            "Freelancer",
+            "Small, well-defined projects; tight budgets",
+            "Lowest",
+            "If they get overloaded with other clients, your project stalls with no backup plan",
+          ],
+          [
+            "Agency",
+            "Multi-part projects needing design, dev, and strategy together",
+            "Highest",
+            "You often work through an account manager instead of the developer directly, which slows feedback",
+          ],
+          [
+            "Dedicated team",
+            "Ongoing work, products that keep evolving",
+            "Mid-to-high, usually monthly",
+            "Needs more project management from your side than a one-off build",
+          ],
+          [
+            "In-house",
+            "Long-term, high-volume development needs",
+            "Salary + benefits, typically 25–40% above base pay",
+            "Expensive to hire and hard to scale down if the workload drops",
+          ],
+        ],
+      },
+      {
+        type: "img",
+        imageKey: "hire-hiring-models",
+        width: 1536,
+        height: 1024,
+        file: "hire-a-web-developer-hiring-models",
+        alt: "Comparison table of freelancer, agency, dedicated team, and in-house web developer hiring models.",
+        caption: "Four ways to hire a web developer, and the real risk of each.",
+      },
+      {
+        type: "p",
+        text: "The model that fits a five-page marketing site rarely fits an e-commerce platform with 200 products and a custom checkout flow. Match the model to the project, not the other way around.",
+      },
+      {
+        type: "p",
+        text: "A freelancer is genuinely the right call for a landing page or a small fix. But a project with multiple moving parts (design, build, and ongoing support) run through a single freelancer tends to stall the moment that person takes on other work, and someone new has to be brought up to speed mid-build.",
+      },
+      {
+        type: "p",
+        text: `If your project involves more than one moving part (design, build, and ongoing support), a project-based quote from a team is usually safer than piecing it together yourself. See [our project-based pricing](${L.pricing}).`,
+      },
+      {
+        type: "cta",
+        text: "Want a team to scope your project and give you one clear number?",
+        label: "Get a free project estimate",
+        to: L.estimate,
+      },
+
+      { type: "h2", text: "What Kind of Developer Do You Actually Need?" },
+      { type: "p", text: "Not every \"web developer\" does the same job. Three types come up most often:" },
+      {
+        type: "ul",
+        items: [
+          "**Front-end developer:** builds what visitors see and click, such as layout, buttons, and animations.",
+          "**Back-end developer:** builds what runs behind the scenes, such as databases, servers, and logic.",
+          "**Full-stack developer:** handles both ends, useful when you don't want to coordinate two separate people.",
+        ],
+      },
+      { type: "p", text: "Here's how that maps to real projects:" },
+      {
+        type: "ul",
+        items: [
+          "**Brochure or marketing site:** front-end-heavy, and sometimes a full-stack generalist is enough.",
+          "**Web application with logins or a dashboard:** needs genuine back-end skill.",
+          "**E-commerce store:** full-stack, ideally with specific platform experience (Shopify, WooCommerce, or a custom build).",
+          "**CMS or headless build:** full-stack with CMS-specific experience, not just general coding skill.",
+        ],
+      },
+      {
+        type: "p",
+        text: `See how we approach [custom web applications](${L.webApplications}), [e-commerce development](${L.ecommerce}), and [CMS and headless builds](${L.headlessCms}) on our services page.`,
+      },
+      {
+        type: "p",
+        text: "Ask directly: \"Have you built something like this before, and can I see it?\" A developer who's strong on marketing sites isn't automatically strong on a checkout flow, and a vague \"yes I can do that\" answer is worth pressing on.",
+      },
+
+      { type: "h2", text: "Can You Just Use AI Instead of Hiring a Developer?" },
+      {
+        type: "p",
+        text: "Short answer: AI website builders handle simple, templated sites well. They struggle with anything custom, and they can't maintain or troubleshoot a site once something breaks.",
+      },
+      {
+        type: "p",
+        text: "AI tools are genuinely good at getting a basic brochure site or a quick prototype online fast. If you need five pages, a contact form, and a clean design, they can get you most of the way there.",
+      },
+      {
+        type: "p",
+        text: "Where they fall apart is custom logic: a booking system with specific rules, a checkout flow with unusual tax handling, an integration with a tool that isn't in the builder's template library. That's where a human developer earns their cost.",
+      },
+      { type: "p", text: "Ask yourself these four questions before deciding:" },
+      {
+        type: "ol",
+        items: [
+          "Does my site need any custom functionality beyond a template?",
+          "Will it need to connect to another system (CRM, booking tool, payment processor)?",
+          "Do I need someone accountable if something breaks after launch?",
+          "Will this site need to grow or change significantly within a year?",
+        ],
+      },
+      {
+        type: "img",
+        imageKey: "hire-ai-or-developer",
+        width: 1536,
+        height: 1024,
+        file: "hire-a-web-developer-ai-or-developer-checklist",
+        alt: "Decision checklist for whether an AI website builder or a human developer fits your project.",
+        caption: "Answer yes to any of these and you need a developer.",
+      },
+      {
+        type: "p",
+        text: "If you answered yes to any of those, you need a developer, possibly one who uses AI tools to work faster, which is different from skipping the developer entirely.",
+      },
+
+      { type: "h2", text: "Where to Find and Hire a Web Developer" },
+      {
+        type: "p",
+        text: "The usual sources are freelance marketplaces, job boards, referrals, and agencies. Each has a trade-off.",
+      },
+      {
+        type: "ul",
+        items: [
+          "**Marketplaces (Upwork, Toptal, Fiverr):** large pool and lower average cost, but the vetting work is entirely on you.",
+          "**Referrals:** often higher trust, but limited to who your network happens to know.",
+          "**Agencies:** vetting is done for you, at a higher price point, with a team instead of one person.",
+        ],
+      },
+      {
+        type: "p",
+        text: `None of these sources guarantee quality on their own. Wherever you find your developer, the vetting step below matters more than where you found them. To see what a vetted team ships, [see our work](${L.portfolio}).`,
+      },
+
+      { type: "h2", text: "How to Vet a Web Developer Before You Hire" },
+      { type: "p", text: "Run through this before you sign anything:" },
+      {
+        type: "ol",
+        items: [
+          "Ask for 2–3 examples of similar projects, not just a general portfolio link.",
+          "Request a short paid test project instead of judging on a conversation alone.",
+          "Ask what happens if a bug appears a week after launch, and whether that is covered or billed separately.",
+          "Confirm who owns the code, the domain, and any paid plugins once the project ends.",
+          "Check for a written contract covering scope, timeline, and payment milestones.",
+          "Ask directly how they handle scope changes mid-project.",
+          "Read reviews critically: look for specifics, not just star ratings.",
+          "Ask one technical question specific to your project and see if the answer is concrete or vague.",
+        ],
+      },
+      {
+        type: "img",
+        imageKey: "hire-vetting-checklist",
+        width: 1024,
+        height: 1536,
+        file: "hire-a-web-developer-vetting-checklist",
+        alt: "Checklist for vetting a web developer before hiring.",
+        caption: "Use this checklist before you sign with any web developer.",
+        narrow: true,
+      },
+      {
+        type: "p",
+        text: "**Red flags:** no contract offered, no clear answer on post-launch support, and vague responses to direct technical questions.",
+      },
+      {
+        type: "p",
+        text: "One pattern worth watching for: a developer who answers \"I'll figure it out\" to a scope question is telling you something about how the whole project will go.",
+      },
+
+      { type: "h2", text: "Don't Stop at the Build: Who Handles What Happens After Launch?" },
+      {
+        type: "p",
+        text: "Here's the part almost every hiring guide skips: your site rarely exists on its own. It needs to capture form submissions, maybe talk to a CRM, and possibly run a chatbot or route leads automatically.",
+      },
+      {
+        type: "p",
+        text: "A developer who only builds pages and a developer who can also wire up automation are not the same hire. It's worth knowing which one you're getting before you sign.",
+      },
+      {
+        type: "p",
+        text: "Picture two outcomes from the same project brief. Site one goes live, looks great, and every form submission lands in an inbox someone has to manually copy into a spreadsheet. Site two goes live and every submission flows straight into the CRM, triggers a follow-up email, and notifies the right person automatically. Same build budget, very different result six months later.",
+      },
+      {
+        type: "img",
+        imageKey: "hire-with-and-without-automation",
+        width: 1536,
+        height: 1024,
+        file: "hire-a-web-developer-with-and-without-automation",
+        alt: "Comparison of a standalone website versus a website connected to automation and business tools.",
+        caption: "The same website, with and without automation behind it.",
+      },
+      {
+        type: "p",
+        text: `Learn more about our [workflow automation](${L.workflowAutomation}) and [AI agents and LLM workflows](${L.aiAgents}), read [what an AI automation company actually does](${L.aiAutomationCompany}), or see our [API and third-party integrations](${L.integrations}).`,
+      },
+      {
+        type: "p",
+        text: "Ask this during the hiring conversation, not after launch: \"Can you also connect this to [CRM/tool name], or is that a separate hire?\" The answer tells you whether you're buying a website or a system that actually runs your business.",
+      },
+      {
+        type: "p",
+        text: `If you're not sure whether your next hire can handle this side of the project, it's worth asking before you sign anything. [Talk to us about what your site needs to connect to](${L.estimate}).`,
+      },
+
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "How much does it cost to hire a web developer?",
+            a: "Expect $25–$180 per hour or $500–$30,000+ per project depending on experience and scope. Project-based pricing is usually clearer than hourly if your scope is well defined from the start.",
+          },
+          {
+            q: "Is it better to hire a freelancer or an agency?",
+            a: "It depends on project complexity. A freelancer suits small, single-part projects; an agency suits multi-part work needing design, development, and ongoing support together under one roof.",
+          },
+          {
+            q: "How long does it take to hire a web developer?",
+            a: "Expect one to a few weeks from posting the project to signing a contract, depending on how many candidates you screen. That timeline is separate from the build itself, which varies by project size.",
+          },
+          {
+            q: "What's the difference between a front-end and a full-stack developer?",
+            a: "A front-end developer builds what users see and interact with (layout, buttons, pages). A full-stack developer handles both that visible layer and the server and database logic running behind it.",
+          },
+          {
+            q: "Do I need a contract before work starts?",
+            a: "Yes. A contract should cover scope, timeline, payment milestones, and who owns the code and assets once the project ends.",
+          },
+          {
+            q: "Should I pay hourly or fixed-price?",
+            a: "Fixed-price works best for a clearly defined scope. Hourly makes more sense for ongoing or open-ended work where the scope may shift.",
+          },
+          {
+            q: "What questions should I ask before hiring a web developer?",
+            a: "Ask for similar project examples, a short paid test task, post-launch support terms, and who owns the code when the project ends.",
+          },
+          {
+            q: "Can a web developer also set up automation or integrations for my site?",
+            a: `Some can and many can't, because it's a separate skill set from building pages. Ask directly before hiring if you need your site connected to a CRM, chatbot, or other tool. Our [workflow automation](${L.workflowAutomation}) work covers exactly this.`,
+          },
+        ],
+      },
+
+      { type: "h2", text: "The Bottom Line" },
+      {
+        type: "p",
+        text: "Hiring a web developer comes down to matching the model to your project and vetting harder than you think you need to. Don't just compare quotes. Compare what's included, who's accountable after launch, and whether automation is part of the conversation from day one.",
+      },
+      {
+        type: "p",
+        text: "If you want a team that handles the build and the automation layer behind it, send us your details and we'll walk through what your project actually needs.",
+      },
+      {
+        type: "cta",
+        text: "Ready to scope your project?",
+        label: "Get a free project estimate",
+        to: L.estimate,
+      },
+    ],
+  },
   {
     slug: "ai-automation-company-what-they-do-cost-how-to-vet-one",
     title: "AI Automation Company: What They Do, Cost & How to Vet One in 2027",
