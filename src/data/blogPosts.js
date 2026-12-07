@@ -41,11 +41,327 @@ export const LINKS = {
   integrations: "/services", // wanted: /services/api-integrations
   estimate: "/contact",
   aiAutomationCompany: "/blog/ai-automation-company-what-they-do-cost-how-to-vet-one",
+  hireWebDeveloper: "/blog/hire-a-web-developer-costs-models-how-to-vet-one",
 };
 
 const L = LINKS;
 
 export const BLOG_POSTS = [
+  {
+    slug: "hire-an-ai-automation-agency-costs-how-to-choose",
+    title: "Hire an AI Automation Agency: Costs & How to Choose",
+    seoTitle: "Hire an AI Automation Agency: Cost & How to Choose | Nexoryn",
+    metaDescription:
+      "What an AI automation agency does, what it costs ($200–$10,000+), and a 1–5 scorecard to compare agencies before you sign.",
+    category: "AI Automation",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    readMinutes: 9,
+    excerpt:
+      "What an AI automation agency does, what engagements cost, the red flags to watch for, and a scoring framework you can run against any agency, including us.",
+    image: "agency-thumbnail",
+    imageAlt: "Hire an AI Automation Agency: Costs & How to Choose, Nexoryn blog thumbnail.",
+    ogImage: "/blog/images/hire-an-ai-automation-agency-thumbnail.png",
+    author: {
+      name: "Waseem",
+      title: "Co-Founder",
+      url: "https://www.linkedin.com/in/waseem-farooq-758a74251/",
+    },
+    byline:
+      "Written by the Nexoryn team that scopes and builds these projects, not a content writer summarizing other agencies' pages.",
+    intro:
+      "If you're ready to hire an AI automation agency, here's the direct answer: it's a company that builds systems connecting AI models with your existing tools to handle work that currently takes people hours, and most engagements start with a scoping conversation, often free or low-cost, before any pricing is finalized.",
+    blocks: [
+      {
+        type: "p",
+        text: "This guide is for a company that's past \"should we automate this\" and into \"who do we actually hire.\" We'll cover what these agencies do, what they cost, the red flags to watch for, and a scoring framework you can apply to any agency, including us. Nexoryn is one of the options this guide describes, and we say so plainly, including where we're not the right fit.",
+      },
+
+      { type: "h2", text: "What Does an AI Automation Agency Actually Do?" },
+      {
+        type: "p",
+        text: "An AI automation agency designs and builds systems that combine AI models with your existing business tools, so work that used to need a person gets handled automatically, and correctly.",
+      },
+      {
+        type: "p",
+        text: "That's different from \"just using ChatGPT.\" A chatbot pasted into a sales call isn't automation. A system that reads an inbound lead, checks it against your CRM, drafts a response, and routes it to the right person is.",
+      },
+      { type: "p", text: "Core services typically include:" },
+      {
+        type: "ul",
+        items: [
+          "**Workflow automation:** connecting tools like your CRM, email, and spreadsheets so data moves between them without manual entry.",
+          "**Conversational AI and chatbots:** for customer support, sales qualification, or internal help-desk work, with human handoff when something needs a real person.",
+          "**Voice AI agents:** an AI that answers phone calls, qualifies the caller, and books appointments directly into your calendar.",
+          "**Custom AI agent development:** bespoke agents or multi-agent systems that read, reason, and act on your own data.",
+          "**Integrations:** making sure the above actually talks to the software you already run.",
+        ],
+      },
+      {
+        type: "p",
+        text: `Read more about [what an AI automation company actually does](${L.aiAutomationCompany}), and see how we approach [workflow automation](${L.workflowAutomation}), [voice AI agents](${L.voiceAgents}), and [AI agents and LLM workflows](${L.aiAgents}) on our services page.`,
+      },
+
+      { type: "h2", text: "How Much Does It Cost to Hire an AI Automation Agency?" },
+      {
+        type: "p",
+        text: "Most AI automation engagements involve an initial scoping call (often free to low-cost), a starter project in the low hundreds to low thousands, and a fuller build running from around $1,000 to $10,000+ depending on complexity.",
+      },
+      {
+        type: "table",
+        head: ["Engagement type", "Typical cost", "What it covers"],
+        rows: [
+          ["Initial scoping call", "Free–$500", "Understanding your workflows, confirming what's worth automating"],
+          ["Starter / pilot workflow", "$200–$1,500", "A single automated workflow or a basic chatbot, built and tested"],
+          ["Fuller implementation", "$1,000–$10,000+", "Multiple workflows, a voice agent, or a custom multi-agent build"],
+          ["Ongoing maintenance/retainer", "$50–$300/month", "Monitoring, bug fixes, and small changes after launch"],
+        ],
+      },
+      {
+        type: "img",
+        imageKey: "agency-cost-table",
+        width: 1200,
+        height: 675,
+        file: "hire-an-ai-automation-agency-cost-table",
+        alt: "Table of AI automation agency costs by engagement type.",
+        caption: "Typical AI automation agency costs by engagement type.",
+      },
+      {
+        type: "p",
+        text: "Beyond the build itself, expect a separate, ongoing cost most quotes leave out: the third-party tools the automation runs on. Workflow platforms, AI usage, and voice-call handling are typically billed directly to you by the provider, not the agency, and usually add up to a modest monthly amount on top of the build cost. Ask any agency to name this upfront, not after you've signed.",
+      },
+      {
+        type: "p",
+        text: `See [our project-based pricing](${L.pricing}) for how we scope and quote this.`,
+      },
+      {
+        type: "p",
+        text: "A quote that only shows a build price, with nothing for ongoing running costs or what happens after launch, isn't a complete quote. Ask what's missing before you compare it to anyone else's.",
+      },
+
+      { type: "h2", text: "AI Automation Agency vs. RPA Vendor vs. In-House vs. SaaS Tool" },
+      { type: "p", text: "Not every automation need calls for the same kind of help." },
+      {
+        type: "table",
+        head: ["Approach", "Best for", "Typical cost", "Real risk"],
+        rows: [
+          [
+            "AI automation agency",
+            "Custom workflows involving judgment, unstructured data, or multiple systems",
+            "Project-based, scoped per engagement",
+            "Higher upfront cost than a tool subscription",
+          ],
+          [
+            "RPA vendor",
+            "Simple, repetitive, rule-based tasks with no real decision-making",
+            "Often licensing + setup fee",
+            "Breaks when the underlying process changes even slightly",
+          ],
+          [
+            "In-house team",
+            "Ongoing, high-volume automation needs across the business",
+            "Salary + benefits, ongoing",
+            "Slow to hire, expensive to maintain a specialized skill set",
+          ],
+          [
+            "SaaS automation tool",
+            "A single, well-defined workflow a non-technical person can configure",
+            "Subscription, usually low",
+            "Hits a wall fast once logic gets more complex than the tool allows",
+          ],
+        ],
+      },
+      {
+        type: "img",
+        imageKey: "agency-comparison",
+        width: 1200,
+        height: 675,
+        file: "hire-an-ai-automation-agency-comparison",
+        alt: "Comparison table of AI automation agency, RPA vendor, in-house team, and SaaS tool options.",
+        caption: "Four ways to automate, and the real risk of each.",
+      },
+      {
+        type: "p",
+        text: "RPA (Robotic Process Automation) automates clicks by following a fixed script. An AI automation agency builds systems that also reason over messy, unstructured input. The difference matters the moment your process involves a judgment call, not just a repeated click.",
+      },
+
+      { type: "h2", text: "When Should You Hire an Agency, and When Shouldn't You?" },
+      {
+        type: "p",
+        text: "An agency is overkill for a single, simple workflow a no-code tool can handle on its own. Don't hire anyone for a basic email-to-spreadsheet sync.",
+      },
+      { type: "p", text: "An agency is the right call when:" },
+      {
+        type: "ul",
+        items: [
+          "Multiple systems need to talk to each other and none of them were built to.",
+          "The workflow involves judgment, not just repetition: reading an email and deciding what to do next, not just forwarding it.",
+          "You need something maintained and iterated on, not a one-time setup.",
+          "You don't have in-house engineering capacity to build and support it yourself.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Here's a quick test: if you can describe the workflow in one sentence with no \"and if this happens, then...\" branches, a SaaS tool will probably handle it. The moment your description needs three or more conditional branches, you're likely looking at agency territory.",
+      },
+      {
+        type: "p",
+        text: "If you already have an engineer who knows your stack and has time to spare, building in-house might be the cheaper option. Just be honest about whether \"time to spare\" is real or aspirational.",
+      },
+
+      { type: "h2", text: "Red Flags to Watch For Before You Sign" },
+      {
+        type: "ul",
+        items: [
+          "**No discovery step offered.** An agency that jumps straight to a full quote without understanding your workflows first is guessing at scope.",
+          "**Vague case studies with no specific numbers.** \"We helped a client save time\" tells you nothing. Ask for the actual metric.",
+          "**No maintenance plan mentioned.** Automation breaks when your tools update or your process changes, so ask who fixes it and what that costs.",
+          "**Heavy lock-in to one platform.** If everything is built inside a single no-code tool with no way to move off it, you're dependent on that tool's pricing and uptime forever.",
+          "**No clear answer on who owns what's built.** Confirm in writing that you own every account, file, and system once the engagement ends.",
+          "**Pushes a technology before understanding your problem.** An agency that recommends a specific AI model or platform before asking what you're trying to solve is selling, not solving.",
+        ],
+      },
+      {
+        type: "img",
+        imageKey: "agency-red-flags",
+        width: 1200,
+        height: 675,
+        file: "hire-an-ai-automation-agency-red-flags",
+        alt: "Checklist of red flags to watch for before hiring an AI automation agency.",
+        caption: "Six red flags to check for before you sign.",
+      },
+      {
+        type: "p",
+        text: `If an agency can't clearly explain how they'd handle something going wrong after launch, that's the answer to whether you should hire them. To see how we work in practice, [see our work](${L.portfolio}).`,
+      },
+
+      { type: "h2", text: "How to Evaluate and Choose the Right Agency" },
+      {
+        type: "p",
+        text: "Here's a scoring framework you can run against any agency, including us. Rate each 1–5:",
+      },
+      {
+        type: "ol",
+        items: [
+          "**Discovery process:** do they map your workflows before quoting, or quote blind?",
+          "**Case study specificity:** do they name real metrics, or just describe outcomes vaguely?",
+          "**Technical range:** can they build custom logic, or only configure existing no-code tools?",
+          "**Pricing transparency:** do they name running costs and maintenance terms unprompted, or only the build price?",
+          "**Ownership clarity:** do you own what gets built, in writing, from day one?",
+          "**Communication during the sales process:** do they explain trade-offs, or only say yes to everything you ask for?",
+        ],
+      },
+      {
+        type: "img",
+        imageKey: "agency-scorecard",
+        width: 1200,
+        height: 675,
+        file: "hire-an-ai-automation-agency-scorecard",
+        alt: "Evaluation scorecard for choosing an AI automation agency.",
+        caption: "Score any agency from 1 to 5 on each of these six points.",
+      },
+      {
+        type: "p",
+        text: "A score below 4 on any of these is worth a direct follow-up question before you sign anything. This isn't a framework designed to make us look good, so run it against us the same way you'd run it against anyone else.",
+      },
+      {
+        type: "p",
+        text: `If you want a second opinion applying this scorecard to a real project you're evaluating, [we're happy to walk through it with you](${L.estimate}).`,
+      },
+
+      { type: "h2", text: "Don't Separate Automation From Your Website" },
+      {
+        type: "p",
+        text: "Here's what most hiring guides skip entirely: automation usually starts with something on your website, such as a form, a landing page, or a chat widget. If that intake point doesn't work well, the automation behind it has nothing good to act on.",
+      },
+      {
+        type: "p",
+        text: "Picture two outcomes from the same automation project. In one, a lead fills out a form, the data is messy or incomplete, and the automation downstream has to guess at what to do with it. In the other, the form is built to capture exactly what the workflow needs, and every submission flows cleanly into the system built to act on it. Same automation budget, very different result.",
+      },
+      {
+        type: "img",
+        imageKey: "agency-intake-point",
+        width: 1200,
+        height: 675,
+        file: "hire-an-ai-automation-agency-intake-point",
+        alt: "Comparison of automation with no working intake point versus automation connected to a functioning website.",
+        caption: "Automation is only as good as the intake point feeding it.",
+      },
+      {
+        type: "p",
+        text: `Read our guide to [hiring a web developer](${L.hireWebDeveloper}), see our [website design and development](${L.webApplications}) work, and learn about our [API and third-party integrations](${L.integrations}).`,
+      },
+      {
+        type: "p",
+        text: "Ask any agency you're evaluating: \"Can you also fix the form or page feeding this, or is that a separate hire?\" An agency that only touches the backend and never looks at the front door is solving half the problem.",
+      },
+      {
+        type: "p",
+        text: `If your automation project also needs someone who can touch the site itself, that's worth flagging before you hire anyone. [Talk to us about the whole picture, not just the backend](${L.estimate}).`,
+      },
+
+      { type: "h2", text: "Where Nexoryn Fits, and Where We Don't" },
+      {
+        type: "p",
+        text: "Plain version: Nexoryn is a good fit if your project involves custom workflow automation, AI chatbots, voice agents, or multi-agent systems tied to a website or web application we're also building or can access, and you want fixed, project-based pricing with a clear written scope instead of an open-ended retainer.",
+      },
+      {
+        type: "p",
+        text: "The honest version of a \"good fit\" page names where it applies, not just where it's flattering. If your project matches the packages above, that's useful information on its own.",
+      },
+
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What does an AI automation agency do?",
+            a: "It designs and builds systems that connect AI models to your existing tools (CRMs, email, forms, internal software) so tasks that need judgment, not just repetition, get handled automatically.",
+          },
+          {
+            q: "How much does it cost to hire an AI automation agency?",
+            a: "Expect a free-to-low-cost scoping call, a starter project in the low hundreds to low thousands, and a fuller build from around $1,000 to $10,000+ depending on complexity. Starting small is usually smarter than committing to a full build upfront.",
+          },
+          {
+            q: "How is an AI automation agency different from an RPA vendor?",
+            a: "RPA (Robotic Process Automation) automates rule-based, repetitive clicks with no real decision-making. An AI automation agency builds systems that also reason over messy or unstructured input, like an email or a scanned document.",
+          },
+          {
+            q: "Should I hire an agency or build in-house?",
+            a: "If you have an engineer with real spare capacity and deep knowledge of your stack, in-house can work. If the project needs dedicated focus and specialized AI experience, an agency is usually faster and less risky.",
+          },
+          {
+            q: "How long does an AI automation project take?",
+            a: "A single-workflow starter build typically takes about a week. A project with several workflows or a chatbot usually takes 2–3 weeks, and a custom multi-agent system can take 4–8 weeks depending on scope.",
+          },
+          {
+            q: "What questions should I ask before hiring an AI automation agency?",
+            a: "Ask about their discovery process, request specific metrics from past projects, confirm who owns what's built, and ask directly what happens if something breaks after launch.",
+          },
+          {
+            q: "Does the agency need to understand my website, not just my backend tools?",
+            a: `Yes, if your automation depends on a form, landing page, or chat widget. An agency that only touches backend systems and ignores the front door is solving half the problem. See our guide to [hiring a web developer](${L.hireWebDeveloper}) for the website side.`,
+          },
+        ],
+      },
+
+      { type: "h2", text: "The Bottom Line" },
+      {
+        type: "p",
+        text: "Hiring an AI automation agency comes down to evaluating them against your own criteria, not their pitch. Run the scorecard in this guide against every agency you're considering, including us, and don't separate the automation decision from whether your website can actually feed it.",
+      },
+      {
+        type: "p",
+        text: "If you want to talk through your project (automation, the website behind it, or both), get a free project estimate and we'll tell you honestly whether we're the right fit.",
+      },
+      {
+        type: "cta",
+        text: "Want an honest read on whether we're the right fit?",
+        label: "Get a free project estimate",
+        to: L.estimate,
+      },
+    ],
+  },
   {
     slug: "hire-a-web-developer-costs-models-how-to-vet-one",
     title: "Hire a Web Developer: Costs, Models & How to Vet One",

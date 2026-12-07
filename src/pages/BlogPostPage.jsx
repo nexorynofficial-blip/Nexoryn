@@ -2,7 +2,6 @@ import { Fragment, useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ArrowLeft, ArrowRight, Clock } from "lucide-react";
 import SplitText from "../components/ui/SplitText";
-import Reveal from "../components/ui/Reveal";
 import { SectionsBackground } from "../components/SectionsBackground";
 import CTASection from "../components/CTASection";
 import Footer from "../components/Footer";
@@ -260,18 +259,7 @@ export default function BlogPostPage() {
               {post.title}
             </SplitText>
 
-            <Reveal y={24} delay={0.2} animateOnMount className="mt-10">
-              <img
-                src={BLOG_IMAGES[post.image]}
-                alt={post.imageAlt}
-                width={1600}
-                height={837}
-                decoding="async"
-                className="h-auto w-full rounded-2xl border border-white/10"
-              />
-            </Reveal>
-
-            <p className="mt-8 text-lg font-medium leading-[1.75] text-white md:text-xl">{post.intro}</p>
+            <p className="mt-10 text-lg font-medium leading-[1.75] text-white md:text-xl">{post.intro}</p>
 
             <div className="mt-10">
               {post.blocks.map((block, i) => (

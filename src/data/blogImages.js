@@ -14,6 +14,12 @@ import hireHiringModels from "../assets/blog/hire-a-web-developer-hiring-models.
 import hireAiOrDeveloper from "../assets/blog/hire-a-web-developer-ai-or-developer-checklist.webp";
 import hireVettingChecklist from "../assets/blog/hire-a-web-developer-vetting-checklist.webp";
 import hireWithAndWithoutAutomation from "../assets/blog/hire-a-web-developer-with-and-without-automation.webp";
+import agencyThumbnail from "../assets/blog/hire-an-ai-automation-agency-thumbnail.webp";
+import agencyCostTable from "../assets/blog/hire-an-ai-automation-agency-cost-table.webp";
+import agencyComparison from "../assets/blog/hire-an-ai-automation-agency-comparison.webp";
+import agencyRedFlags from "../assets/blog/hire-an-ai-automation-agency-red-flags.webp";
+import agencyScorecard from "../assets/blog/hire-an-ai-automation-agency-scorecard.webp";
+import agencyIntakePoint from "../assets/blog/hire-an-ai-automation-agency-intake-point.webp";
 
 // Bundled images, looked up by the key a post uses in blogPosts.js. Kept apart
 // from the post text so blogPosts.js has no asset imports and the build-time
@@ -35,4 +41,10 @@ export const BLOG_IMAGES = {
   "hire-ai-or-developer": hireAiOrDeveloper,
   "hire-vetting-checklist": hireVettingChecklist,
   "hire-with-and-without-automation": hireWithAndWithoutAutomation,
+  "agency-thumbnail": agencyThumbnail,
+  "agency-cost-table": agencyCostTable,
+  "agency-comparison": agencyComparison,
+  "agency-red-flags": agencyRedFlags,
+  "agency-scorecard": agencyScorecard,
+  "agency-intake-point": agencyIntakePoint,
 };
