@@ -1,4 +1,5 @@
 import Hero from "../components/Hero";
+import RealEstateSection from "../components/RealEstateSection";
 import AutomationShowcase from "../components/AutomationShowcase";
 import Problems from "../components/Problems";
 import Solutions from "../components/Solutions";
@@ -15,7 +16,7 @@ import { useProgressiveMount } from "../hooks/useProgressiveMount";
 // plate) render immediately; these mount one per task right after the first
 // paint (see useProgressiveMount), so the first paint doesn't have to wait for
 // the whole page to be built.
-const SLICES = 8; // Automation, Problems, Solutions, Services, Portfolio, Reviews, CTA, Footer
+const SLICES = 9; // Real estate, Automation, Problems, Solutions, Services, Portfolio, Reviews, CTA, Footer
 
 export default function Home() {
   const n = useProgressiveMount(SLICES, () => ScrollTrigger.refresh());
@@ -28,16 +29,17 @@ export default function Home() {
       <div className="relative">
         <SectionsBackground hideTopFadeOnMobile />
         <div className="relative z-10">
-          {n >= 1 && <AutomationShowcase />}
-          {n >= 2 && <Problems />}
-          {n >= 3 && <Solutions />}
-          {n >= 4 && <Services />}
-          {n >= 5 && <Portfolio />}
-          {n >= 6 && <Reviews />}
+          {n >= 1 && <RealEstateSection />}
+          {n >= 2 && <AutomationShowcase />}
+          {n >= 3 && <Problems />}
+          {n >= 4 && <Solutions />}
+          {n >= 5 && <Services />}
+          {n >= 6 && <Portfolio />}
+          {n >= 7 && <Reviews />}
         </div>
       </div>
-      {n >= 7 && <CTASection />}
-      {n >= 8 && <Footer />}
+      {n >= 8 && <CTASection />}
+      {n >= 9 && <Footer />}
     </>
   );
 }
